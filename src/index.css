@@ -1,7 +1,5 @@
 @import "tailwindcss";
 
-@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Nunito:wght@300;400;600;700;800;900&family=Pacifico&display=swap');
-
 /* ── Custom properties ── */
 @theme {
   --font-pacifico: 'Pacifico', cursive;
